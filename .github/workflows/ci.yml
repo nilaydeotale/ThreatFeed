@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a
-      - uses: actions/setup-node@66f83c8206e0997178c8fd7bf1da9efccf5dd388
+      - uses: actions/setup-node@387287a7d32bdc8b6ab6db35e67b89becb1ef1b0
         with:
           node-version: 22
           cache: npm
